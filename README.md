@@ -6,6 +6,12 @@ I built and configured a simulated small business network using Cisco Packet Tra
 
 The purpose of this project was to gain hands-on experience with network infrastructure, network segmentation, routing, automatic IP addressing, and basic network security.
 
+## Download Project
+
+[Download Cisco Packet Tracer Lab (.pkt)](https://github.com/Nicholas4916/small-business-network-lab/raw/main/Small-Business-Network.pkt)
+
+Requires Cisco Packet Tracer 9.0.1 or a compatible version to run the simulation.
+
 ## Network Topology
 
 ![Network Topology](network-topology.png)
