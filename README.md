@@ -1,2 +1,107 @@
-# small-business-network-lab
-Small business network simulation using Cisco Packet Tracer, VLANs, DHCP, inter-VLAN routing and access control lists.
+# Small Business Network Infrastructure Lab
+
+## Project Overview
+
+I built and configured a simulated small business network using Cisco Packet Tracer. The network connects six computers across three departments: IT, Human Resources, and Finance.
+
+The purpose of this project was to gain hands-on experience with network infrastructure, network segmentation, routing, automatic IP addressing, and basic network security.
+
+## Network Topology
+
+![Network Topology](network-topology.png)
+
+## Technologies Used
+
+- Cisco Packet Tracer 9.0.1
+- Cisco IOS
+- Cisco 2911 Router
+- Cisco 2960-24TT Switch
+- IPv4 Addressing and Subnetting
+- Virtual Local Area Networks (VLANs)
+- DHCP
+- 802.1Q Trunking
+- Inter-VLAN Routing
+- Access Control Lists (ACLs)
+
+## Network Configuration
+
+| Department | VLAN | Subnet | Default Gateway |
+|---|---|---|---|
+| IT | 10 | 192.168.10.0/24 | 192.168.10.1 |
+| Human Resources | 20 | 192.168.20.0/24 | 192.168.20.1 |
+| Finance | 30 | 192.168.30.0/24 | 192.168.30.1 |
+
+## Implementation
+
+- Configured three departmental VLANs.
+- Assigned six switch access ports to their respective VLANs.
+- Configured an 802.1Q trunk connection.
+- Implemented router-on-a-stick inter-VLAN routing.
+- Created three DHCP pools for automatic IP assignment.
+- Configured an extended ACL to restrict HR traffic destined for Finance.
+- Tested network connectivity and security policies.
+
+## DHCP Results
+
+All six computers successfully received IP addresses automatically.
+
+| Department | Assigned IP Addresses |
+|---|---|
+| IT | 192.168.10.11 - 192.168.10.12 |
+| HR | 192.168.20.11 - 192.168.20.12 |
+| Finance | 192.168.30.11 - 192.168.30.12 |
+
+## Connectivity and Security Testing
+
+| Test | Packet Loss | Result |
+|---|---|---|
+| IT to IT | 0% | Passed |
+| IT to HR | 0% | Passed |
+| IT to Finance | 0% | Passed |
+| IT to Default Gateway | 0% | Passed |
+| HR to Finance (after ACL) | 100% | Blocked as intended |
+| HR to IT (after ACL) | 0% | Passed |
+
+The initial inter-VLAN ping tests experienced minor packet loss, likely due to ARP resolution. Repeated tests achieved 0% packet loss.
+
+## Network Security
+
+An extended access control list was applied to the HR router subinterface to prevent IPv4 traffic from HR from reaching the Finance network while permitting other traffic.
+
+The ACL is stateless, so it also restricts HR replies to Finance-initiated connections.
+
+## Skills Developed
+
+- Network infrastructure configuration
+- Cisco IOS command-line interface
+- Network segmentation
+- Router and switch administration
+- IP address management
+- Network troubleshooting
+- Network security fundamentals
+- Technical documentation
+
+## Running the Project
+
+1. Download Small-Business-Network.pkt.
+2. Open the file in Cisco Packet Tracer.
+3. Inspect the router and switch configurations.
+4. Test connectivity using the PC command prompt.
+
+## Project Information
+
+Completed: December 2026
+
+This project was completed as a guided, hands-on networking lab to develop practical IT and cybersecurity skills.
+
+## Author
+
+Nicholas Davis
+
+Information Technology Student
+
+Florida A&M University | Class of 2029
+
+Portfolio: https://nicholas4916.github.io/
+
+LinkedIn: https://www.linkedin.com/in/nicholas-davis3/
