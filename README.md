@@ -76,6 +76,34 @@ An extended access control list was applied to the HR router subinterface to pre
 
 The ACL is stateless, so it also restricts HR replies to Finance-initiated connections.
 
+## Configuration and Testing Evidence
+
+### VLAN Configuration
+Switch configuration showing departmental VLANs and network segmentation.
+
+![VLAN Configuration](screenshots/vlan-configuration.png)
+
+### Router Configuration
+Router configuration for inter-VLAN routing and network communication.
+
+![Router Configuration](screenshots/router-configuration.png)
+
+### DHCP Bindings
+Verification of automatic IP address assignments across departments.
+
+![DHCP Bindings](screenshots/dhcp-bindings.png)
+
+### Connectivity Testing
+Verification of network communication between devices.
+
+![Connectivity Testing](screenshots/connectivity-test.png)
+
+### Access Control Testing
+Verification of traffic restrictions between the HR and Finance departments.
+
+![ACL Testing](screenshots/acl-test.webp)
+
+
 ## Skills Developed
 
 - Network infrastructure configuration
