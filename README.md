@@ -14,7 +14,7 @@ Requires Cisco Packet Tracer 9.0.1 or a compatible version to run the simulation
 
 ## Network Topology
 
-![Network Topology](network-topology.png)
+![Network Topology](screenshots/network-topology.png)
 
 ## Technologies Used
 
