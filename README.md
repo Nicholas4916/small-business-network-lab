@@ -104,6 +104,32 @@ Verification of traffic restrictions between the HR and Finance departments.
 ![ACL Testing](screenshots/acl-test.webp)
 
 
+## Device Configuration Files
+
+The following Cisco IOS configuration files document
+the network infrastructure implemented in this lab.
+
+- [Router Configuration](configurations/router-config.txt)
+- [Switch Configuration](configurations/switch-config.txt)
+
+## Troubleshooting
+
+| Issue | Possible Cause | Troubleshooting Method |
+|---|---|---|
+| Initial packet loss | ARP resolution | Repeat ping tests |
+| Incorrect IP assignment | DHCP or VLAN configuration | Verify DHCP pools and VLAN assignments |
+| Failed inter-VLAN communication | Trunk or router configuration | Verify trunk ports and router subinterfaces |
+| Unauthorized network access | Incorrect ACL configuration | Review ACL rules and interface placement |
+
+## Future Improvements
+
+- Disable unused switch ports.
+- Implement switch port security.
+- Configure secure remote administration using SSH.
+- Introduce centralized network monitoring.
+- Implement stateful firewall policies.
+- Expand the network with additional departments.
+
 ## Skills Developed
 
 - Network infrastructure configuration
